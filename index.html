@@ -56,7 +56,7 @@
     }
 
     .glass, .glass-elevated {
-      text-shadow: 0 1px 3px rgba(255, 255, 255, 0.55);
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7), 0 1px 8px rgba(255, 255, 255, 0.4);
     }
     .glass {
       position: relative;
@@ -146,7 +146,7 @@
           <span class="monogram">SL</span>
           Suyam Lodha
         </a>
-        <ul class="hidden sm:flex items-center gap-8 text-sm text-neutral-700">
+        <ul class="hidden sm:flex items-center gap-8 text-sm text-neutral-800">
           <li><a href="#about" class="hover:text-neutral-900 transition-colors">About</a></li>
           <li><a href="#projects" class="hover:text-neutral-900 transition-colors">Projects</a></li>
           <li><a href="#education" class="hover:text-neutral-900 transition-colors">Education</a></li>
@@ -161,11 +161,11 @@
     <section id="hero" class="min-h-screen flex flex-col justify-center px-6 max-w-5xl mx-auto">
       <div class="glass rounded-[2.5rem] p-8 sm:p-14 max-w-3xl">
         <p class="text-sm font-medium text-neutral-800 mb-2">Suyam Lodha</p>
-        <p class="text-sm text-neutral-600 mb-4">Computer Science & IT · IEM Kolkata · 2027</p>
+        <p class="text-sm text-neutral-800 mb-4">Computer Science & IT · IEM Kolkata · 2027</p>
         <h1 class="text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.05] mb-6">
           I build backend systems<br class="hidden sm:block" /> that hold up under scrutiny.
         </h1>
-        <p class="text-lg text-neutral-700 max-w-2xl mb-10">
+        <p class="text-lg text-neutral-800 max-w-2xl mb-10">
           Java and Python engineer focused on correctness — I write the tests that try to break my own work
           before someone else does. CGPA 8.89.
         </p>
@@ -184,25 +184,25 @@
       <div class="glass rounded-3xl p-8 grid grid-cols-2 sm:grid-cols-4 gap-6">
         <div>
           <h3 class="text-sm font-medium text-neutral-800 mb-3">Languages</h3>
-          <ul class="text-sm text-neutral-600 space-y-1">
+          <ul class="text-sm text-neutral-800 space-y-1">
             <li>Java</li><li>Python</li><li>SQL</li><li>JavaScript</li><li>C</li>
           </ul>
         </div>
         <div>
           <h3 class="text-sm font-medium text-neutral-800 mb-3">Frameworks</h3>
-          <ul class="text-sm text-neutral-600 space-y-1">
+          <ul class="text-sm text-neutral-800 space-y-1">
             <li>Spring Boot 3</li><li>Flask</li><li>React</li>
           </ul>
         </div>
         <div>
           <h3 class="text-sm font-medium text-neutral-800 mb-3">Data</h3>
-          <ul class="text-sm text-neutral-600 space-y-1">
+          <ul class="text-sm text-neutral-800 space-y-1">
             <li>PostgreSQL</li><li>MySQL</li><li>SQLite</li>
           </ul>
         </div>
         <div>
           <h3 class="text-sm font-medium text-neutral-800 mb-3">Practice</h3>
-          <ul class="text-sm text-neutral-600 space-y-1">
+          <ul class="text-sm text-neutral-800 space-y-1">
             <li>JUnit 5 / pytest</li><li>Docker</li><li>Git</li><li>REST API design</li>
           </ul>
         </div>
@@ -219,13 +219,13 @@
         <article class="sm:col-span-6 glass-elevated rounded-3xl p-8 sm:p-10">
           <div class="flex flex-wrap items-baseline justify-between gap-4 mb-4">
             <h3 class="text-2xl font-semibold">LungsAI</h3>
-            <span class="text-xs text-neutral-600">Python · TensorFlow · scikit-learn · Streamlit</span>
+            <span class="text-xs text-neutral-800">Python · TensorFlow · scikit-learn · Streamlit</span>
           </div>
-          <p class="text-neutral-700 mb-4">
+          <p class="text-neutral-800 mb-4">
             Chest X-ray classifier built on MobileNetV2 transfer learning over a 20,000-image dataset —
             then stress-tested until it broke.
           </p>
-          <p class="text-neutral-600 text-sm mb-4">
+          <p class="text-neutral-800 text-sm mb-4">
             It failed on external data. Root cause: patient leakage between train and test splits, and each
             class sourced from a different dataset — the model had learned the dataset, not the pathology.
             Rebuilt with patient-grouped splits and ran a controlled ablation across architectures and
@@ -241,12 +241,12 @@
         <article class="sm:col-span-3 glass rounded-3xl p-8">
           <div class="mb-4">
             <h3 class="text-xl font-semibold mb-1">Page Pulse</h3>
-            <span class="text-xs text-neutral-600">Java 21 · Spring Boot 3 · JSoup · React · Docker</span>
+            <span class="text-xs text-neutral-800">Java 21 · Spring Boot 3 · JSoup · React · Docker</span>
           </div>
-          <p class="text-neutral-700 text-sm mb-4">
+          <p class="text-neutral-800 text-sm mb-4">
             Audits any URL — HTTP status, response time, meta description, missing alt text, word count.
           </p>
-          <p class="text-neutral-600 text-sm mb-6">
+          <p class="text-neutral-800 text-sm mb-6">
             Parser kept network-free by design, enabling 14 JUnit 5 tests across happy path, malformed HTML
             and failure cases. SSRF guard rejects private, loopback and cloud-metadata addresses before any
             request goes out.
@@ -260,12 +260,12 @@
         <article class="sm:col-span-3 glass rounded-3xl p-8">
           <div class="mb-4">
             <h3 class="text-xl font-semibold mb-1">ResumeForge</h3>
-            <span class="text-xs text-neutral-600">Python · Flask · SQLAlchemy · PostgreSQL · pytest</span>
+            <span class="text-xs text-neutral-800">Python · Flask · SQLAlchemy · PostgreSQL · pytest</span>
           </div>
-          <p class="text-neutral-700 text-sm mb-4">
+          <p class="text-neutral-800 text-sm mb-4">
             Multi-user resume builder — account auth, CRUD across six resume sections, server-side PDF export.
           </p>
-          <p class="text-neutral-600 text-sm mb-6">
+          <p class="text-neutral-800 text-sm mb-6">
             Normalized 7-table schema with cascade deletes. One section registry replaced 20 near-identical
             routes with 3. 33 pytest tests weighted toward authorization — proving one user can't read, edit
             or delete another's data, and that form-supplied IDs can't be forged.
@@ -287,25 +287,25 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div class="glass rounded-3xl p-8">
           <h3 class="font-medium mb-1">Institute of Engineering and Management, Kolkata</h3>
-          <p class="text-sm text-neutral-700 mb-1">B.Tech, Computer Science & IT — CGPA 8.89</p>
-          <p class="text-sm text-neutral-500">Aug 2023 – 2027 (expected)</p>
+          <p class="text-sm text-neutral-800 mb-1">B.Tech, Computer Science & IT — CGPA 8.89</p>
+          <p class="text-sm text-neutral-800">Aug 2023 – 2027</p>
         </div>
         <div class="glass rounded-3xl p-8">
           <h3 class="font-medium mb-3">Certifications</h3>
-          <ul class="text-sm text-neutral-700 space-y-2">
+          <ul class="text-sm text-neutral-800 space-y-2">
             <li>Java Programming: Solving Problems with Software — Duke University (Coursera), 2026</li>
             <li>Cryptography Specialization — University of Colorado (Coursera), 2024–25</li>
           </ul>
         </div>
         <div class="glass rounded-3xl p-8">
           <h3 class="font-medium mb-1">St. Patrick's Higher Secondary School (ISC), Asansol</h3>
-          <p class="text-sm text-neutral-700 mb-1">Class XII — 90.75%</p>
-          <p class="text-sm text-neutral-500">2022</p>
+          <p class="text-sm text-neutral-800 mb-1">Class XII — 90.75%</p>
+          <p class="text-sm text-neutral-800">2022</p>
         </div>
         <div class="glass rounded-3xl p-8">
           <h3 class="font-medium mb-1">Sacred Heart School (ICSE), Adra</h3>
-          <p class="text-sm text-neutral-700 mb-1">Class X — 87.6%</p>
-          <p class="text-sm text-neutral-500">2020</p>
+          <p class="text-sm text-neutral-800 mb-1">Class X — 87.6%</p>
+          <p class="text-sm text-neutral-800">2020</p>
         </div>
       </div>
     </section>
@@ -315,8 +315,8 @@
     ============================================================ -->
     <section id="contact" class="reveal px-6 max-w-5xl mx-auto py-24">
       <div class="glass rounded-3xl p-8 sm:p-10 mb-6">
-        <h2 class="text-sm uppercase tracking-widest text-neutral-600 mb-4">Contact</h2>
-        <p class="text-neutral-700 max-w-xl">
+        <h2 class="text-sm uppercase tracking-widest text-neutral-800 mb-4">Contact</h2>
+        <p class="text-neutral-800 max-w-xl">
           Open to Software Development Engineer roles and conversations about backend systems, testing
           discipline, and things that broke in interesting ways.
         </p>
@@ -330,7 +330,7 @@
 
   </main>
 
-  <footer class="relative z-10 px-6 max-w-5xl mx-auto py-10 text-xs text-neutral-500">
+  <footer class="relative z-10 px-6 max-w-5xl mx-auto py-10 text-xs text-neutral-800">
     Built by Suyam Lodha.
   </footer>
 
